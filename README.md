@@ -19,7 +19,6 @@
 ---
 
 ## 🏗️ Структура проекта
-
 ```
 library_manager_project/
 ├── library_manager/              ← основной пакет
