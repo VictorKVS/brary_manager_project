@@ -14,18 +14,17 @@
 - Принципы модульной архитектуры
 
 ## 🏗️ Структура проекта
-library_manager_project/
-├── library_manager/
-│ ├── init.py
-│ ├── catalog.py
-│ ├── report.py
-│ └── utils/
-│ ├── init.py
-│ ├── data_validation.py
-│ └── formatting.py
-├── main.py
-├── screenshot.png
-└── README.md
+##library_manager_project/
+##│ ├── init.py
+##│ ├── catalog.py
+##│ ├── report.py
+##│ └── utils/
+##│ ├── init.py
+##│ ├── data_validation.py
+##│ └── formatting.py
+##├── main.py
+##├── screenshot.png
+## └── README.md
 
 
 ## 📦 Реализованные модули
